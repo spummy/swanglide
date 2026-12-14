@@ -24,8 +24,8 @@ juce_add_plugin(GlideChords
     PRODUCT_NAME "Glide Chords")
 
 target_sources(GlideChords PRIVATE
-    Source/PluginProcessor.cpp
-    Source/PluginEditor.cpp)
+    PluginProcessor.cpp
+    PluginEditor.cpp)
 
 target_compile_definitions(GlideChords PUBLIC
     JUCE_WEB_BROWSER=0
